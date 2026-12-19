@@ -82,6 +82,7 @@ p,
 a {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 14px;
+  line-height: 1.5;
 }
 
 strong {
@@ -132,4 +133,24 @@ h2 {
 
 span.highlight {
   background-color: #ffffd0;
+}
+
+/* Projects section: separate project entries more clearly while keeping
+   each project's model links grouped tightly together. */
+.project-row > td {
+  padding: 15px;
+}
+
+.project-row > td:last-child {
+  padding: 22px 0;
+}
+
+.project-row .project-summary {
+  margin: 0 0 8px;
+  line-height: 1.5;
+}
+
+.project-row .project-model {
+  margin: 0;
+  line-height: 1.5;
 }
